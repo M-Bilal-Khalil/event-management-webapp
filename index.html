@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Event Horizon</h1>
+        <p>Manage and explore upcoming events</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Search Bar -->
+        <input type="text" id="searchInput" placeholder="Search by event name or date (YYYY-MM-DD)">
+
+        <!-- Event List -->
+        <section id="eventList" class="event-list">
+            <!-- Events will be injected here by JavaScript -->
+        </section>
+
+        <!-- Add Event Form -->
+        <section class="form-section">
+    <h2>Add New Event</h2>
+
+    <form id="eventForm">
+
+        <div class="input-group">
+            <span>📌</span>
+            <input type="text" id="eventName" placeholder="Event Name">
+        </div>
+
+        <div class="input-group">
+            <span>📅</span>
+            <input type="date" id="eventDate">
+        </div>
+
+        <div class="input-group textarea-group">
+            <span>📝</span>
+            <textarea id="eventDescription" placeholder="Event Description"></textarea>
+        </div>
+
+        <button type="submit">Add Event</button>
+        <p id="warningMessage" class="warning"></p>
+
+    </form>
+</section>
+
+
+    </main>
+
+    <footer>
+    <div class="footer-content">
+        <p>
+            Built with ❤️ by <strong>Muhammad Bilal</strong>
+        </p>
+        <p class="footer-sub">
+            © <span id="year"></span> Event Horizon. All rights reserved.
+        </p>
+    </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
